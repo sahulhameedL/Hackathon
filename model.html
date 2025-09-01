@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Model Viewer</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>3D Model Viewer</h1>
+    <nav>
+      <button onclick="navigateTo('index.html')">Home</button>
+      <button onclick="navigateTo('about.html')">About</button>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Interactive Visualization</h2>
+      <p>Explore the 3D model rendered in Google Colab. If it doesn't load, please refresh or check your internet connection.</p>
+      <iframe 
+        src="https://colab.research.google.com/drive/YOUR_NOTEBOOK_ID?usp=sharing"
+        width="100%" 
+        height="600px" 
+        frameborder="0"
+        onerror="handleModelError()"
+        loading="lazy"
+      ></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 FlowerVision Hackathon Team</p>
+  </footer>
+
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>
